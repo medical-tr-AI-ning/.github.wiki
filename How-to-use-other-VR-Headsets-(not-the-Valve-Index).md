@@ -1,5 +1,3 @@
-# How to use other VR Headsets (not the Valve Index)
-
 You can use any VR Headset which is supported by SteamVR.
 If you are not using the Valve Index, you need to take an additional step, to map the controls to your VR controllers.
 
